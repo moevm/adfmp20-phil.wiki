@@ -20,7 +20,7 @@
 
 ![](encycl.png)
 
-|  | Click | Scroll | Zoom | Text Input | Sum |
+| App | Click | Scroll | Zoom | Text Input | Sum |
 | :-: | :-: | :-: | :-: | :-: | :-: |
 | Карманный философский словарь | 5 | 0 | 1 | 1 | 7 |
 | Wikipedia | 2 | 0 | 0 | 1 | 3 |
@@ -44,7 +44,7 @@
 
 ![](ht2.png)
 
-|  | Click | Scroll | Sum |
+| App | Click | Scroll | Sum |
 | :-: | :-: | :-: | :-: | :-: | :-: |
 | Карманный философский словарь | 2 | 3 | 5 |
 | History Timeline | 5 | 10 | 15 |
@@ -65,7 +65,7 @@
 
 ![](ht1.png)
 
-|  | Click | Scroll | Sum |
+| App | Click | Scroll | Sum |
 | :-: | :-: | :-: | :-: | :-: | :-: |
 | Карманный философский словарь | 3 | 1 | 4 |
 | History Timeline | 10 | 0 | 10 |
